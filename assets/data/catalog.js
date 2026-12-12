@@ -109,7 +109,7 @@ setVar("CATEGORIES", [
 setVar("COMMODITIES", [
     {
         id: 1, category_id: 1, name: "zen", cover: "assets/images/cover-zen.svg",
-        price: 15, stock: 100, order_sold: 0, delivery_way: 1, recommend: 1,
+        price: 15, stock: 0, order_sold: 0, delivery_way: 1, recommend: 1,
         tags: [{ text: "热销", color: "orange" }],
         // 描述支持换行：一行 = 一个段落；其中的 http(s) 链接会自动变成可点击链接
         description: "预览视频：https://www.bilibili.com/video/BV12yVE6wE5P?t=2.2",
@@ -145,7 +145,7 @@ setVar("COMMODITIES", [
     },
     {
         id: 7, category_id: 1, name: "基岩版挂服机+注入(匹配手机玩家，永不封)", cover: "assets/images/cover-jiyan.svg",
-        price: 35, stock: 100, order_sold: 0, delivery_way: 1, recommend: 1,
+        price: 35, stock: 0, order_sold: 0, delivery_way: 1, recommend: 1,
         tags: [{ text: "新品", color: "red" }],
         description: "预览视频：https://www.bilibili.com/video/BV1byh16ZEDn/\n挂服机和注入都是电脑的！！！",
         config: {}
@@ -166,7 +166,7 @@ setVar("COMMODITIES", [
     },
     {
         id: 10, category_id: 1, name: "Nilore", cover: "assets/images/cover-nilore.svg",
-        price: 22, stock: 100, order_sold: 0, delivery_way: 1, recommend: 1,
+        price: 22, stock: 0, order_sold: 0, delivery_way: 1, recommend: 1,
         tags: [{ text: "新品", color: "red" }],
         description: "",
         config: {}
