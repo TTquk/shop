@@ -170,5 +170,12 @@ setVar("COMMODITIES", [
         tags: [{ text: "新品", color: "red" }],
         description: "",
         config: {}
+    },
+    {
+        id: 11, category_id: 1, name: "fue-preview (pe网易手机版)", cover: "assets/images/cover-fue.svg",
+        price: 25, stock: 100, order_sold: 0, delivery_way: 1, recommend: 1,
+        tags: [{ text: "新品", color: "red" }],
+        description: "首款pe手机版客户端，49+功能",
+        config: {}
     }
 ]);
