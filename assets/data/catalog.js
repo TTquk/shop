@@ -166,7 +166,7 @@ setVar("COMMODITIES", [
     },
     {
         id: 10, category_id: 1, name: "Nilore", cover: "assets/images/cover-nilore.svg",
-        price: 22, stock: 0, order_sold: 0, delivery_way: 1, recommend: 1,
+        price: 22, stock: 100, order_sold: 0, delivery_way: 1, recommend: 1,
         tags: [{ text: "新品", color: "red" }],
         description: "",
         config: {}
